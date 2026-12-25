@@ -3,12 +3,12 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=ujjwal2327" align="right" />
+<img src="https://komarev.com/ghpvc/?username=ujjwal2327&color=b88a3e" align="right" />
 <br/>
 
-![Intro](https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&duration=4000&lines=Hi+There!+👋;+I'm+Ujjwal+Maheshwari!)
+![Intro](https://readme-typing-svg.herokuapp.com/?font=Righteous&color=b88a3e&size=35&center=true&vCenter=true&duration=4000&lines=Hi+There!+👋;+I'm+Ujjwal+Maheshwari!)
 
-### Trying to learn something new every day, and shipping most of it. Lately that's a shop app that works without internet and a file converter that runs in your browser, so your files are never sent to a server.
+### Trying to learn something new every day, and shipping most of it. Lately that's a shop app that works without internet and a file converter that runs in your browser, so your files are never sent to a server
 
 ### [🔗 Portfolio](https://angstrom.vercel.app/users/ujjwal) | [📧 Email](mailto:ujjwal2327@gmail.com)
 
@@ -19,63 +19,65 @@
 
 
 ## 🧑‍💻 Profiles
-[<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/profiles/github.svg" alt="GitHub" width="30" height="30" title="GitHub" />](https://github.com/ujjwal2327)&nbsp;
-[<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/profiles/twitter.svg" alt="Twitter" width="30" height="30" title="Twitter" />](https://twitter.com/ujjwal2327)&nbsp;
-[<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/profiles/codechef.svg" alt="CodeChef" width="30" height="30" title="CodeChef" />](https://www.codechef.com/users/ujjwal_2327)&nbsp;
-[<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/profiles/leetcode.svg" alt="LeetCode" width="30" height="30" title="LeetCode" />](https://leetcode.com/ujjwal2327)&nbsp;
-[<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/profiles/linkedin.svg" alt="LinkedIn" width="30" height="30" title="LinkedIn" />](https://www.linkedin.com/in/ujjwal2327)&nbsp;
+[<img src="https://angstrom.vercel.app/icons/gold/github.svg" alt="github" width="30" height="30" title="github" />](https://github.com/ujjwal2327)&nbsp;
+[<img src="https://angstrom.vercel.app/icons/gold/twitter.svg" alt="twitter" width="30" height="30" title="twitter" />](https://twitter.com/ujjwal2327)&nbsp;
+[<img src="https://angstrom.vercel.app/icons/gold/codechef.svg" alt="codechef" width="30" height="30" title="codechef" />](https://www.codechef.com/users/ujjwal_2327)&nbsp;
+[<img src="https://angstrom.vercel.app/icons/gold/leetcode.svg" alt="leetcode" width="30" height="30" title="leetcode" />](https://leetcode.com/ujjwal2327)&nbsp;
+[<img src="https://angstrom.vercel.app/icons/gold/instagram.svg" alt="instagram" width="30" height="30" title="instagram" />](https://www.instagram.com/ujjwalmaheshwari2327)&nbsp;
 
 
 ---  
 
 
 ## ✨ Tech Stack
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/language/typescript.svg" alt="typescript" width="30" height="30" title="typescript" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/language/javascript.svg" alt="javascript" width="30" height="30" title="javascript" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/react.svg" alt="react" width="30" height="30" title="react" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/static_site_generator/nextjs.svg" alt="nextjs" width="30" height="30" title="nextjs" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/backend_dev/nodejs.svg" alt="nodejs" width="30" height="30" title="nodejs" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/tailwind.svg" alt="tailwind" width="30" height="30" title="tailwind" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/database/postgresql.svg" alt="postgresql" width="30" height="30" title="postgresql" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/language/java.svg" alt="java" width="30" height="30" title="java" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/backend_dev/springboot.svg" alt="springboot" width="30" height="30" title="springboot" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/database/redis.svg" alt="redis" width="30" height="30" title="redis" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/testing/puppeteer.svg" alt="puppeteer" width="30" height="30" title="puppeteer" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/other/git.svg" alt="git" width="30" height="30" title="git" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/html.svg" alt="html" width="30" height="30" title="html" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/css.svg" alt="css" width="30" height="30" title="css" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/sass.svg" alt="sass" width="30" height="30" title="sass" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/backend_dev/express.svg" alt="express" width="30" height="30" title="express" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/database/mongodb.svg" alt="mongodb" width="30" height="30" title="mongodb" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/database/mysql.svg" alt="mysql" width="30" height="30" title="mysql" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/frontend_dev/redux.svg" alt="redux" width="30" height="30" title="redux" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/baas/firebase.svg" alt="firebase" width="30" height="30" title="firebase" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/software/postman.svg" alt="postman" width="30" height="30" title="postman" />&nbsp;
-<img src="https://raw.githubusercontent.com/Ujjwal2327/Angstrom/2e9d7911f83f5eed8a9e2ca840c2d06fcfb7f7d0/public/icons/categorizedSkills/language/c++.svg" alt="c++" width="30" height="30" title="c++" />&nbsp;prisma, 
-supabase, 
-shadcn-ui, 
-radix-ui, 
-zod, 
-react-hook-form, 
-zustand, 
-tanstack-query, 
-authjs, 
-clerk, 
-react-flow, 
-openai, 
-payment-gateway, 
-ffmpeg, 
-webassembly, 
-monaco-editor, 
-mermaid, 
-tiptap, 
-recharts, 
-yt-dlp, 
-vercel, 
-socket.io, 
-gemini, 
-drizzle, 
-convex
+<img src="https://angstrom.vercel.app/icons/gold/typescript.svg" alt="typescript" width="30" height="30" title="typescript" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/javascript.svg" alt="javascript" width="30" height="30" title="javascript" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/react.svg" alt="react" width="30" height="30" title="react" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/nextjs.svg" alt="nextjs" width="30" height="30" title="nextjs" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/nodejs.svg" alt="nodejs" width="30" height="30" title="nodejs" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/tailwind.svg" alt="tailwind" width="30" height="30" title="tailwind" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/postgresql.svg" alt="postgresql" width="30" height="30" title="postgresql" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/java.svg" alt="java" width="30" height="30" title="java" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/springboot.svg" alt="springboot" width="30" height="30" title="springboot" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/prisma.svg" alt="prisma" width="30" height="30" title="prisma" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/supabase.svg" alt="supabase" width="30" height="30" title="supabase" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/shadcnui.svg" alt="shadcn-ui" width="30" height="30" title="shadcn-ui" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/radixui.svg" alt="radix-ui" width="30" height="30" title="radix-ui" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/zod.svg" alt="zod" width="30" height="30" title="zod" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/reacthookform.svg" alt="react-hook-form" width="30" height="30" title="react-hook-form" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/zustand.svg" alt="zustand" width="30" height="30" title="zustand" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/tanstackquery.svg" alt="tanstack-query" width="30" height="30" title="tanstack-query" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/authjs.svg" alt="authjs" width="30" height="30" title="authjs" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/clerk.svg" alt="clerk" width="30" height="30" title="clerk" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/redis.svg" alt="redis" width="30" height="30" title="redis" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/puppeteer.svg" alt="puppeteer" width="30" height="30" title="puppeteer" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/reactflow.svg" alt="react-flow" width="30" height="30" title="react-flow" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/openai.svg" alt="openai" width="30" height="30" title="openai" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/paymentgateway.svg" alt="payment-gateway" width="30" height="30" title="payment-gateway" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/ffmpeg.svg" alt="ffmpeg" width="30" height="30" title="ffmpeg" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/webassembly.svg" alt="webassembly" width="30" height="30" title="webassembly" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/monacoeditor.svg" alt="monaco-editor" width="30" height="30" title="monaco-editor" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/mermaid.svg" alt="mermaid" width="30" height="30" title="mermaid" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/tiptap.svg" alt="tiptap" width="30" height="30" title="tiptap" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/recharts.svg" alt="recharts" width="30" height="30" title="recharts" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/ytdlp.svg" alt="yt-dlp" width="30" height="30" title="yt-dlp" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/vercel.svg" alt="vercel" width="30" height="30" title="vercel" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/git.svg" alt="git" width="30" height="30" title="git" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/html.svg" alt="html" width="30" height="30" title="html" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/css.svg" alt="css" width="30" height="30" title="css" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/sass.svg" alt="sass" width="30" height="30" title="sass" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/express.svg" alt="express" width="30" height="30" title="express" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/mongodb.svg" alt="mongodb" width="30" height="30" title="mongodb" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/mysql.svg" alt="mysql" width="30" height="30" title="mysql" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/redux.svg" alt="redux" width="30" height="30" title="redux" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/firebase.svg" alt="firebase" width="30" height="30" title="firebase" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/socketio.svg" alt="socket.io" width="30" height="30" title="socket.io" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/postman.svg" alt="postman" width="30" height="30" title="postman" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/cpp.svg" alt="c++" width="30" height="30" title="c++" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/gemini.svg" alt="gemini" width="30" height="30" title="gemini" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/drizzle.svg" alt="drizzle" width="30" height="30" title="drizzle" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/convex.svg" alt="convex" width="30" height="30" title="convex" />&nbsp;
+<img src="https://angstrom.vercel.app/icons/gold/claude.svg" alt="claude" width="30" height="30" title="claude" />&nbsp;
 
 
 ---  
@@ -106,6 +108,9 @@ convex
 ### 🌟 YT Labs | [Code](https://github.com/Ujjwal2327/YT-Labs) | [Live](https://yt-labs.vercel.app/)
 - Paste a YouTube link — a video, a Short or a whole playlist — and get MP4 up to 4K, MP3 up to 320kbps, or the full-resolution thumbnail. No API key, no sign-up. One catch: YouTube blocks datacenter IPs, so the hosted demo can't actually download; it works when you run it yourself.
 
+### 🌟 Shubh Invites | [Code](https://github.com/Ujjwal2327) | [Live](https://wedding.shubhinvites.workers.dev)
+- Wedding Websites and Invitation video
+
 
 ---  
 
@@ -113,7 +118,22 @@ convex
 ## 🔥 GitHub Streak  
 <div align="center">
 
-![Ujjwal Maheshwari's GitHub Streak](https://streak-stats.demolab.com?user=ujjwal2327&theme=transparent)
+![Ujjwal Maheshwari's GitHub Streak](https://streak-stats.demolab.com?user=ujjwal2327&theme=transparent&ring=b88a3e&fire=b88a3e&currStreakNum=b88a3e&sideNums=b88a3e&currStreakLabel=b88a3e&sideLabels=b88a3e&dates=b88a3e&stroke=b88a3e&border=b88a3e)
+
+</div>
+
+
+---  
+
+
+## 🚀 GitHub Stats
+<div align="center">
+
+![Ujjwal Maheshwari's GitHub stats](https://github-readme-stats.vercel.app/api?username=ujjwal2327&theme=transparent&show_icons=true&title_color=b88a3e&text_color=b88a3e&icon_color=b88a3e&ring_color=b88a3e&border_color=b88a3e&hide=contribs,prs&rank_icon=github)
+
+![Ujjwal Maheshwari's GitHub stats](https://github-readme-stats.vercel.app/api?username=ujjwal2327&theme=transparent&show_icons=true&title_color=b88a3e&text_color=b88a3e&icon_color=b88a3e&ring_color=b88a3e&border_color=b88a3e)
+
+![Ujjwal Maheshwari's GitHub stats](https://github-readme-stats.vercel.app/api?username=ujjwal2327&theme=transparent&show_icons=true&title_color=b88a3e&text_color=b88a3e&icon_color=b88a3e&ring_color=b88a3e&border_color=b88a3e&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile)
 
 </div>
 
